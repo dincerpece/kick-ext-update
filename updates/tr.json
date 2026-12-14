@@ -1,0 +1,312 @@
+{
+  "currentVersion": "1.0.24",
+  "forceUpdate": false,
+  "history": [
+    {
+      "version": "1.0.24",
+      "intro": "Kick Tools with dp v1.0.24 ile Oynatıcı Stüdyosu ve yayın kayıt araçları, takip edilen kanallarda anlık arama, çok daha hızlı yayın ön izleme ve kapsamlı performans iyileştirmeleri geldi:",
+      "highlights": [
+        {
+          "id": "following-filter",
+          "icon": "search",
+          "title": "Takip Edilen Kanallar Filtresi",
+          "summary": "Sol menüdeki takip edilen kanalları kanal adı, slug veya kategoriye göre anında arayın.",
+          "description": "Takip Edilen Kanallar bölümüne yerleşik arama kutusu eklendi ve varsayılan olarak aktif edildi. Tüm takip ettiğiniz kanallar arka planda yüklenir; canlı kanallar her zaman üstte kalacak şekilde isim, slug veya kategoriye göre anlık filtreleme yapabilirsiniz.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/following-filter/following-filter.mp4"
+        },
+        {
+          "id": "player-tools",
+          "icon": "sliders",
+          "title": "Oynatıcı Stüdyosu, Yayın Kaydedici ve İstatistikler",
+          "summary": "Görüntü ve ses filtreleri, kalite/FPS seçilebilir MP4 yayın kaydı, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü doğrudan oynatıcı çubuğunda.",
+          "description": "Kick video oynatıcısına taşınabilir ve tam ekran uyumlu profesyonel araçlar eklendi. Oynatıcı Stüdyosu ile parlaklık, kontrast, doygunluk, renk tonu, yakınlaştırma, çevirme ve hazır görüntü modlarını genel veya kanal bazlı kaydedebilir; ses yükseltici (%300'e kadar), kompresör ve mono ses kullanabilirsiniz. Yayın Kaydedici ile yeniden kodlama olmadan doğrudan MP4/TS/WebM formatında, çözünürlük ve FPS seçerek doğrudan diske kayıt alabilir; Yayın İstatistikleri panelinden anlık FPS, tampon, bitrate ve kare verilerini takip edip tek tıkla PNG ekran görüntüsü indirebilirsiniz.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
+        }
+      ],
+      "improvements": [
+        {
+          "title": "Yerel Sohbet Arşivi",
+          "detail": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor; mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesaj geçmişini görebilirsiniz."
+        },
+        {
+          "title": "Hızlandırılmış Yayın Ön İzleme ve Ses Kontrolü",
+          "detail": "Yayın ön izleme doğrudan hafif HLS oynatıcıya geçirilerek çok daha hızlı hale getirildi; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır)."
+        },
+        {
+          "title": "Bellek ve Performans Optimizasyonu",
+          "detail": "Uzun yayınlarda yüksek RAM kullanımına yol açan bellek sızıntıları ve gereksiz render'lar giderildi."
+        },
+        {
+          "title": "Güvenlik İyileştirmeleri",
+          "detail": "Kritik noktalardaki eklenti izinleri daraltılarak güvenlik seviyesi artırıldı."
+        },
+        {
+          "title": "Kullanıcı Kartı & Aksiyon Paneli Düzenlemeleri",
+          "detail": "Kart açılırken oluşan boyut kayması giderildi, aksiyon paneline gölge ve kenarlık eklendi, yanıt mesajları daha sade ve okunabilir hale getirildi."
+        },
+        {
+          "title": "Rol Vurguları Yanıtlarda da Aktif",
+          "detail": "Sohbetteki rol vurguları artık yanıt verilen (reply) mesajlarda da sorunsuz çalışıyor."
+        },
+        {
+          "title": "Arayüz Düzeltmeleri",
+          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması ve izleyici istatistikleri tooltip katman sorunu düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi."
+        }
+      ],
+      "message": [
+        "Takip edilen kanallar filtresi artık aktif! Ve varsayılan olarak açıktır. Takip ettiğiniz kanalları kanal adı, slug veya kategoriye göre anında bulabilirsiniz.",
+        "Oynatıcı Stüdyosu eklendi: görüntü/ses filtreleri, kanal bazlı profiller, çözünürlük ve FPS seçilebilir doğrudan MP4/TS yayın kaydedici, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü alma artık oynatıcı çubuğunda.",
+        "Sohbet mesajları artık yerel veritabanında (son 1 saat / 100.000 mesaja kadar) saklanıyor; mod olmadığınız kanallarda da kullanıcıların bu yayındaki mesaj geçmişini görebiliyorsunuz.",
+        "Yayın ön izleme hızlandırıldı; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır).",
+        "Kullanıcı kartı açılırken mesajlar yüklenene kadar oluşan pencere kayması (boyut değişimi) düzeltildi.",
+        "Moderasyon aksiyon panelinin dış çerçevesine belli olması için gölge (shadow) ve kenarlık eklendi.",
+        "Mesaj geçmişlerinde kaydırma (scroll) çuğubunun içeriğin üzerine gelmesi düzeltildi.",
+        "Yayın ön izleme, Moderasyon günlükleri ve Emote izleme başlıkları kaldırıldı.",
+        "İzleyici istatistiklerinde tooltip'in önde görünmesi sağlandı.",
+        "Güvenlik için bazı kritik yerlerin izinleri daraltıldı.",
+        "Fazla bellek kullanımına yol açan hatalar giderildi.",
+        "Rol vurguları verilen cevaplarda da artık çalışıyor."
+      ]
+    },
+    {
+      "version": "1.0.23",
+      "message": [
+        "Raid iptali kararlı hale getirildi.",
+        "Reklam engelleme sorunları giderildi.",
+        "Kullanıcı kartlarına hediye Kicks rozeti eklendi."
+      ]
+    },
+    {
+      "version": "1.0.22",
+      "message": [
+        "Kick sınıf değişikliği sonrası bozulan yayın ön izlemesi düzeltildi."
+      ]
+    },
+    {
+      "version": "1.0.21",
+      "message": [
+        "Ana sayfa kanal gizleme butonu boyutu güncellendi.",
+        "Ayarlar modalının donma/takılma sorunu giderildi.",
+        "Uygulama butonunun boyutu ayarlandı ve animasyon eklendi.",
+        "Kanal gizlemelerindeki sorun giderildi.",
+        "Kenar çubuğu (sidebar) kanal arka planının çalışmama sorunu giderildi.",
+        "Yayın ön izlemesinde, sol kenar çubuğundaki (sidebar) ön izleme penceresinin açılmama sorunu giderildi.",
+        "Yayın ön izleme altına bir açıklama eklendi.",
+        "Dashboard'da bazen modal açılmama sorunu giderildi."
+      ]
+    },
+    {
+      "version": "1.0.20",
+      "message": [
+        "Bazı modüllerde bağlantı yapısı iyileştirildi.",
+        "Raid iptali iyileştirildi.",
+        "Bildirimlerin gitmesine engel olan buglar giderilip, stabilite sağlandı.",
+        "Moderasyon günlüklerinin başka sayfaya eklenmesi düzeltildi."
+      ]
+    },
+    {
+      "version": "1.0.19",
+      "message": [
+        "Öngörü paneli artık aktif! Canlı tahminleri, kilitlenme durumlarını ve kazanan seçenekleri anlık olarak takip edebilirsiniz. Oy dağılımlarını, katlama oranlarını ve en çok puan yatıran izleyicileri tek bir ekrandan kolayca görüntüleyebilirsiniz.",
+        "Dashboard sayfasına ayarlar butonu ve moderasyon günlükleri artık eklendi.",
+        "Reklam engelleyiciye eklenen yeni 'Diğer Reklam Servislerini Engelle' özelliği, Kick dışındaki üçüncü taraf reklam ağlarını arka planda sessizce engeller. Sayfayı yenilemenize gerek kalmadan anında devreye girerek daha hızlı ve gizli bir izleme deneyimi sunar. Ve varsayılan olarak açıktır.",
+        "Tüm modül ayarları ve tercihler için anlık dinleyici desteği eklendi; değişiklikler pencereler arası eşzamanlı olarak yansıtılıyor.",
+        "Favori kullanıcılar ve öne çıkarılan mesajlar için anlık senkronizasyon eklendi, değişiklikler tüm pencerelerde eşzamanlı yansıyacak.",
+        "Tooltip'ler belirlenen maksimum genişliğe ulaşana kadar tek satırda kalacak ve sonrasında alt satıra kayacak şekilde optimize edildi.",
+        "Kullanıcı kartlarının ekran dışına taşması engellendi, eşzamanlı kart sınırı 2'ye düşürüldü, açık karta tıklandığında pencerenin yenilenmeden en öne gelmesi sağlandı ve kapatma butonu daha görünür hale getirildi."
+      ]
+    },
+    {
+      "version": "1.0.18",
+      "message": [
+        "Artık uygulamamız 38 farklı dilde kullanıma sunulmuştur! Varsayılan dil olarak tarayıcınızın dili baz alınmıştır. Değiştirmek isterseniz sağ üst köşeden dilediğiniz dili seçebilirsiniz.",
+        "Chrome web mağazası yapılandırması, başta İngilizce ve Türkçe olmak üzere toplam 35 dili kapsayacak şekilde yerelleştirildi ve küresel varsayılan dil İngilizce olarak ayarlandı.",
+        "Reklam Engelleyici artık aktif! Canlı yayın ve vod reklamlarını kesintisiz bir şekilde engelleyen bu akıllı sistem, ayar değişikliklerinin kusursuz bir şekilde geçerli olması için yayın sayfasını otomatik olarak yeniler. Ve varsayılan olarak aktifdir.",
+        "Uzantı ayarlarınızı artık yedekleyebilir veya geri yükleyebilirsiniz. Sistem bilgisi altındaki Ayarlar başlığından bunlara ulaşabilirsiniz.",
+        "Güncelleme notları artık hem Türkçe hem de İngilizce olarak sunulmaktadır. Tarayıcı diliniz Türkçe değilse varsayılan olarak İngilizce baz alınır.",
+        "Güncelleme dosyaları okunabilirlik açısından md formatından json formatına dönüştürüldü.",
+        "Kullanıcı detay kartına Kick tier seviyesine özel banner, arka plan ve hareketli profil animasyonları eklendi. Banner için herhangi bir seviye sınırı bulunmazken; arka plan minimum 10. seviyeye, hareketli profil animasyonları ise yalnızca 40. seviye ve üzerine ulaşmış kullanıcılarda görünür olmaktadır.",
+        "Moderasyon günlüklerindeki gereksiz border kaldırıldı.",
+        "Moderasyon ihlal etiketlerine 'Platform Kara Listesi' desteği eklendi.",
+        "Ayarlar menü renkleri daha koyu hale getirildi.",
+        "Bazı svg ikonlarındaki renk durak noktaları (stopColor), react için yeniden yazıldı.",
+        "İçerik görüntüleyicideki açılan pencerenin aksiyon butonlarının kaybolmasına neden olan bir sorun giderildi.",
+        "Kullanıcı detay kartında sürükleme imleci düzeltildi, uzaklaştırma/yasaklama durumlarındaki senkronizasyon hataları giderildi, çoklu sekme açılışlarında tıklanan kartın öne gelmesi sağlandı ve nota tıklandığında not penceresinin kart ile birlikte hareket etmesi sağlandı.",
+        "Moderasyon araçlarının stabilitesi sağlanıp bulundukları yer değiştirildi ve çapraz işlem ikonu güncellendi.",
+        "Ayar yedekleme formatı daha güvenli bir yapıya geçirildi. Yedekler artık tarih ve saat damgalı olarak dışa aktarılıyor.",
+        "Geçmiş sürümler, arayüzü daha sade hale getirmek için açılır kapanır (dropdown) bir yapıya taşındı.",
+        "Kick'in sınıf değişiklikleri doğrultusunda raid iptalinde yaşanan hatalar nedeniyle, DOM seçicilerine bağımlılığı ortadan kaldırmak ve kararlılığı artırmak adına veri tabanlı bir mimariye geçildi.",
+        "Moderasyon altındaki açıklamalardan biri kaldırıldı.",
+        "Raid iptalleri için masaüstü bildirimleri eklendi. Varsayılan olarak kapalı olan bu özelliği ayarlardan açarak; hangi kanaldan, hangi kanala ve kaç kişiyle raid atılırken iptal edildiği bilgisini alabilirsiniz.",
+        "Açılan ayar menüsündeki klavye olaylarının ana sayfaya sızarak site kısayollarını tetiklemesi engellendi.",
+        "TypeScript için tip güvenliği adına güncellemeler yapıldı."
+      ]
+    },
+    {
+      "version": "1.0.17",
+      "message": [
+        "Kenar Çubuğu Kanal Arka Planı artık aktif! Varsayılan olarak kapalı olan bu ayarı 'Kenar Çubuğu Kanal Arka Planı' başlığı altında bulup açabilirsiniz. Sol menüdeki takip edilen veya önerilen kanallara profil fotoğraflarının arka plan olarak blur efekti ile ekler.",
+        "Kick sınıf değişiklikleri doğrultusunda, ekranın farklı boyutlardaki görünümleri için uygulama butonunun ilgili alanlara doğru şekilde yerleştirilmesi sağlandı.",
+        "Ayarlardaki header boşlukları yeniden düzenlendi."
+      ]
+    },
+    {
+      "version": "1.0.16",
+      "message": [
+        "Otomatik Yayın Açıcı'da, arka planda aniden ses çıkmasını önlemek amacıyla yayınlar 'Yayın Sesi' ayarına bağlı olarak artık sessiz başlatılır. Bu ayarı dilediğiniz gibi kapatıp açabilir; sesi doğrudan kick oynatıcısının sağ üst köşesinden açabilirsiniz.",
+        "Kick'in DOM öğelerindeki sınıf (class) değişimi sonrasında gelişmiş moderasyon modunun bozulması düzeltildi.",
+        "Güvenlik için 2 paketin sürümü yükseltildi.",
+        "Bazı modüllerdeki açıklama ve yazı hataları düzeltildi.",
+        "Tema arayüzüne bir adet arka plan ve iki adet yazı rengi eklendi.",
+        "Kick'in son arayüz güncellemesiyle değişen CSS sınıflarına uyum sağlandı.",
+        "Tema renklerinin ezilmesini önlemek için CSS özgüllük (specificity) kuralları güçlendirildi."
+      ]
+    },
+    {
+      "version": "1.0.15",
+      "message": [
+        "Otomatik yayın açıcı artık aktif! Takip ettiğiniz bir yayıncı canlı yayına başladığında bildirimleriniz açıksa yayınları kaçırmayacaksınız!",
+        "Sistem bilgisi altında, modül bilgisinde modül sıralaması sıfırlaması eklendi. Artık tek tuşla varsayılan sıralamalara dönebilirsiniz.",
+        "Modüller artık çok daha derli toplu ve sıralarını dilediğiniz gibi düzenleyebiliyorsunuz! Bu sayede istediğiniz modüle daha hızlı ulaşabilir ve arayüzü kendi kullanımınıza göre sıralamasını değiştirebilirsiniz.",
+        "Yayın bildirim ayarları için olan bildirim sesi değiştirildi.",
+        "Artık Kick üzerindeki tüm kanallardan ve sayfalardan bağımsız olarak genel bir tema belirleyebilirsiniz. İstediğiniz temayı seçip 'Genel Tema Uygula' seçeneğini aktif ettiğinizde, veya bu ayar açıkken temayı değiştirip kaydettiğinizde özel bir tema atanmamış olan tüm sayfalarda bu genel tema geçerli olacaktır.",
+        "Emote izleme penceresi artık varsayılan 'sm' boyutu dahil olmak üzere 3 farklı boyutta açılabilir.",
+        "Sesli bildirim destekleyen tüm modüllere ses seviyesi özelliği entegre edildi. Artık dilediğiniz modülün bildirim sesini ayarlayabilirsiniz.",
+        "Yeni eklenen modüllerin sağ üst köşesinde artık 'Yeni' etiketi yer almaktadır. Bu güncelleme sonrasında, daha önce hiç kullanılmamış olan modüller yeniden yükleme ardından vurgulanacaktır.",
+        "İzleyici sayısı gösteriminde ki gereksiz DOM öğeleri kaldırıldı.",
+        "Kullanıcı detay kartında artık kullanıcının seri(streak) seviyesi gösteriliyor.",
+        "Kullanıcı detay kartındaki takip etme, favorilere ekleme, mesajları öne çıkarma butonları yeniden düzenlendi.",
+        "Paylaşılan bağlantılara özel oynatıcılarımız artık aktif! İçerik gösteriminde kick klip, yayın videosu linki paylaştığınız zaman modern bir arayüze sahip oynatıcı ile anında izleyebilirsiniz.",
+        "İçerik gösteriminde youtube, kick, kick klipler, kick videolar artık yatay youtube shorts gibi içerikler dikey gösteriliyor. İnstagram, x(twitter) ise dikeye yakın bir ölçeklendirme ile sunuluyor.",
+        "İçerik gösteriminde artık instagram ve x (twitter), sisteminizin koyu veya açık mod tercihiyle tam uyumlu çalışarak anında yanıt veriyor.",
+        "İçerik gösteriminde youtube shorts, kick klip, kick video paylaşımları için ikonlar yenilendi. Buton boyutu ve aralıkları iyileştirildi."
+      ]
+    },
+    {
+      "version": "1.0.14",
+      "message": [
+        "Kelime dedektörü artık aktif! Belirlediğiniz anahtar kelimeler sohbette yazıldığında mesajı vurgular, size sesli ve görsel anlık bildirim gönderir. Sohbetteki vurgulama rengini renk seçici ile dilediğiniz gibi değiştirebilir veya varsayılan rengi tercih edebilirsiniz.",
+        "Eklenti ayarlarındaki modülleri artık sağ üst köşelerinde bulunan tutamaç (tutma noktaları) aracılığıyla dilediğiniz gibi sürükleyip sıralayabilirsiniz. Yaptığınız sıralama değişiklikleri anlık olarak kaydedilir ve hem ana ekranda hem de ayarlar modal penceresinde eş zamanlı olarak senkronize edilir.",
+        "Favorilere eklenen kullanıcılardaki bir bug giderildi.",
+        "Güncelleme notlarında modal kapama butonundaki bir bug giderildi.",
+        "Kullanıcı detay kartındaki ai ile silinen mesajların, silinme nedenlerinin anahtar seti güncellendi.",
+        "İzleyici sayacının yanındaki istatistikler, artık yayıncının izleyici sayısını gizleyip gizlemediğinden bağımsız olarak; 'İzleyici Sayısı' ayarınız açık olduğu sürece gösterilecek şekilde düzenlendi."
+      ]
+    },
+    {
+      "version": "1.0.13",
+      "message": [
+        "Yayın bildirimleri artık aktif! Varsayılan olarak aktiftir. Takip ettiğiniz kanallar canlı yayına geçtiğinde anında haberdar olursunuz; üstelik kick hesabınıza giriş yaptığınız sürece masaüstü görsel veya sesli bildirim seçeneklerini dilediğiniz gibi açıp kapatarak bu deneyimi tamamen kişiselleştirebilirsiniz.",
+        "İçerik görüntüleyicide artık youtube shorts videoları desteklenmekte olup genel tanımlamalar ve kararlılık iyileştirildi.",
+        "İçerik görüntüleyici, varsayılan 'sm' boyutu dahil olmak üzere 3 farklı boyutta açılabilir ve dilediğiniz gibi yeniden boyutlandırılabilir.",
+        "Sistem bilgisi eklendi! Artık kaç adet modülün çalıştığını görebiliyorsunuz.",
+        "İzleyici sayısı gösteriminde artık katılım oranını ve sohbete katılanların ortalamasını görebiliyorsunuz.",
+        "Yayın ön izlemesinde, soldaki kenar çubuğu (sidebar) daraltıldığında ön izlemenin çalışmama sorunu düzeltildi.",
+        "Kullanıcı detay kartındaki rozetler fazla olduğunda ortaya çıkan sıkışma sorunu, scroll (kaydırma) özelliği eklenerek giderildi.",
+        "Raid iptali yeniden kurulumlarda artık varsayılan olarak kapalı geliyor."
+      ]
+    },
+    {
+      "version": "1.0.12",
+      "message": [
+        "Kick Tools ayarları artık tamamen sayfanın içine entegre edildi! Sağ üst köşede, profil resminizin solunda yer alan yeşil eklenti butonuna tıklayarak tüm ayarlarınızı tek bir pencereden yönetebilirsiniz.",
+        "İçerik görüntüleyici artık aktif! Chat'te atılan linkler ayrı bir pencerede açılabilir. Şu an için desteklenen platformlar (x, youtube, kick).",
+        "Rol vurguları artık aktif! Moderatör, vip ve og gibi roller chat'te artık vurgulanıyor.",
+        "Raid iptali iyileştirildi.",
+        "Kanal gizlemede ki bir bug giderildi.",
+        "Eklentinin açıklaması düzenlendi.",
+        "GitHub'da farklı bir altyapıya geçiş yapılarak kararlılık arttırıldı ve bağlantı sorunları giderildi.",
+        "Kullanıcı detay kartındaki overlay köşeleri yumuşatıldı."
+      ]
+    },
+    {
+      "version": "1.0.11",
+      "message": [
+        "Kanal gizleme artık aktif! Ana sayfadaki önerilen kanalları tek tuş ile gizleyebilir, önerilenlerde karşınıza çıkmalarını engelleyebilirsiniz.",
+        "Kullanıcı detay kartındaki takip etme kısmındaki bir hata giderildi.",
+        "Tüm özellikler, kodun yönetilebilirliğini artırmak için kendi bağımsız bileşenlerine (components) taşındı."
+      ]
+    },
+    {
+      "version": "1.0.10",
+      "message": [
+        "Raid iptalindeki bir bug giderildi."
+      ]
+    },
+    {
+      "version": "1.0.9",
+      "message": [
+        "Moderasyon günlüklerinin sayfa geçişlerinde DOM dan kaybolma sorunu giderildi."
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "message": [
+        "Kick'in yanıt vermemesi durumunda canlı izleyici sayacının hatalı gösterimi düzeltildi."
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "message": [
+        "Moderasyon günlüklerindeki tooltip gölge rengi düzeltildi.",
+        "Kick güncellemesinden kaynaklanan kullanıcı moderasyon işlemleri sınıf (class) değişimi hatası giderildi."
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "message": [
+        "Canlı izleyici sayacının, Kick'in kendi sayacının yüklenme süresiyle çakışarak ekranda titreme (flicker) yapması engellendi.",
+        "Kullanıcı detay kartındaki rozetlerin, kanalın özel abonelik rozetleri yerine sabit varsayılan ikonlarla görünmesi hatası giderildi.",
+        "Chrome eklenti altyapısıyla çakışan gereksiz 'preload' (önceden yükleme) konsol uyarısı giderildi.",
+        "Emote ön izleme de sayfa dışına taşma sorunu düzeltildi.",
+        "Moderasyon günlüklerindeki kullanıcı için açılan pencerenin ve kullanıcı için eklenen Notlar penceresinin sayfa dışına taşma sorunu düzeltildi."
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "message": [
+        "Yayıncı modu artık aktif! Yayıncı modu ile kendi kanalınız için çeşitli aksiyonlara erişebilirsiniz.",
+        "Raid iptali artık aktif! Gidilmesini istemediğiniz kanallara raid yoluyla gitmeyin.",
+        "Moderasyon günlükleri artık aktif! Chat'in üst tarafında bulunan moderasyon günlükleri ile artık yasaklamalar, zaman aşımları, silinen mesajlar ve chat temizliği gibi aksiyonları görebilirsiniz.",
+        "Cevaplanma bildirimleri artık aktif! Etiketlenme bildirimlerindeki gibi artık mesajlarınıza cevap verildiğinde sesli veya görsel olarak bildirim alabiliyorsunuz.",
+        "Emote izleme artık aktif! Bir emote'un üzerine geldiğinizde ayrı bir pencerede daha büyük olarak görüntüleyebilirsiniz.",
+        "Yayın ön izleme penceresinin sayfa yenilenme sonrası kayıtlı ayarı ile başlatılmama sorunu ve bir bug düzeltildi.",
+        "Kullanıcı üzerindeki moderatör işlemlerinde font hatası düzeltildi.",
+        "Etiketlenme ve cevaplanmalarda kanal değişiminde çalışmama sorunu düzeltildi.",
+        "Kickin sayfa hızlandırmak için bazı DOM öğelerini silmeme doğrultusunda Moderasyon Günlükleri aracının sayfa geçişlerinde kaybolma sorunu düzeltildi.",
+        "Gelişmiş Moderasyon Modu artık aktif! Bu mod ile Kick'in varsayılan paneli yerine; çapraz ban, özel susturma süreleri ve detaylı sohbet geçmişi sunan gelişmiş moderasyon paneline erişebilirsiniz.",
+        "Bazı paketlerin sürümleri güvenlik nedeniyle güncellendi."
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "message": [
+        "Yayın Ön İzleme artık aktif! Takip ettiğiniz veya önerilen kanalların üzerine geldiğinizde yayını canlı olarak ön izleyebilirsiniz.",
+        "Local storage üzerinde ki anahtar isimleri düzenlendi."
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "message": [
+        "Güncelleme notları iyileştirildi."
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "message": [
+        "Mesajları öne çıkarmalardaki sayfa yenileme sonrası çalışmama sorunu düzeltildi."
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "message": [
+        "Güncelleme notları artık aktif.",
+        "Eski güncelleme notlarına artık eklenti üzerinden erişilebiliyor.",
+        "Favori kullanıcıları çerçeveli gösterme eklendi.",
+        "Satır arka planı vurgulama desteği getirildi.",
+        "Performans iyileştirmeleri yapıldı.",
+        "Modal içi scroll renkleri düzeltildi."
+      ]
+    }
+  ]
+}
