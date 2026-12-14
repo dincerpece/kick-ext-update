@@ -49,6 +49,10 @@
           "detail": "Chat role highlights now work reliably on replied messages as well."
         },
         {
+          "title": "Dashboard Moderation & Prediction Panel Fix",
+          "detail": "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down."
+        },
+        {
           "title": "UI Fixes",
           "detail": "Fixed scrollbar overlap in message histories and tooltip layering in viewer stats; simplified headers for Stream Preview, Moderation Logs, and Emote Preview."
         }
@@ -65,7 +69,8 @@
         "Fixed the tooltip appearing behind elements in viewer stats.",
         "Restricted permissions in certain critical areas for improved security.",
         "Fixed bugs causing excessive memory usage.",
-        "Role highlights now also work on replied messages."
+        "Role highlights now also work on replied messages.",
+        "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down."
       ]
     },
     {

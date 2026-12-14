@@ -49,6 +49,10 @@
           "detail": "Sohbetteki rol vurguları artık yanıt verilen (reply) mesajlarda da sorunsuz çalışıyor."
         },
         {
+          "title": "Dashboard Moderasyon & Öngörü Paneli Düzeltmesi",
+          "detail": "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık açıldığında sohbeti aşağı itmeden üst katmanda açılıyor."
+        },
+        {
           "title": "Arayüz Düzeltmeleri",
           "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması ve izleyici istatistikleri tooltip katman sorunu düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi."
         }
@@ -65,7 +69,8 @@
         "İzleyici istatistiklerinde tooltip'in önde görünmesi sağlandı.",
         "Güvenlik için bazı kritik yerlerin izinleri daraltıldı.",
         "Fazla bellek kullanımına yol açan hatalar giderildi.",
-        "Rol vurguları verilen cevaplarda da artık çalışıyor."
+        "Rol vurguları verilen cevaplarda da artık çalışıyor.",
+        "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık sohbeti aşağı itmeden üst katmanda açılıyor."
       ]
     },
     {
