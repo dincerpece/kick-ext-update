@@ -7,7 +7,7 @@
       "intro": "Kick Tools with dp v1.0.24 ile Oynatıcı Stüdyosu ve yayın kayıt araçları, takip edilen kanallarda anlık arama, çok daha hızlı yayın ön izleme ve kapsamlı performans iyileştirmeleri geldi:",
       "highlights": [
         {
-          "id": "following-filters",
+          "id": "following-filter",
           "icon": "search",
           "title": "Takip Edilen Kanallar Filtresi",
           "summary": "Sol menüdeki takip edilen kanalları kanal adı, slug veya kategoriye göre anında arayın.",
