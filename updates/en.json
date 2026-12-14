@@ -4,7 +4,7 @@
   "history": [
     {
       "version": "1.0.24",
-      "intro": "Kick Tools with dp v1.0.24 brings Player Studio & stream recording tools, instant followed-channel search, much faster stream previews, and major performance improvements:",
+      "intro": "Kick Tools with dp v1.0.24 brings Player Tools, instant followed-channel search, much faster stream previews, and major performance improvements:",
       "highlights": [
         {
           "id": "following-filter",
@@ -17,9 +17,9 @@
         {
           "id": "player-tools",
           "icon": "sliders",
-          "title": "Player Studio, Stream Recorder & Live Stats",
+          "title": "Player Tools (Studio, Stream Recorder & Live Stats)",
           "summary": "Visual & audio filters, direct MP4/TS stream recording with quality/FPS selection, live telemetry HUD, and one-click screenshots right in the player bar.",
-          "description": "Added draggable, fullscreen-ready studio tools directly inside the Kick video player. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click.",
+          "description": "Draggable, fullscreen-ready Player Tools have been added directly inside the Kick video player and are enabled by default. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
         }
       ],
@@ -55,7 +55,7 @@
       ],
       "message": [
         "Followed channels filter is now active! It is enabled by default. You can instantly find your followed channels by channel name, slug, or category.",
-        "Added Player Studio: visual & audio filters, per-channel profiles, direct MP4/TS stream recorder with resolution & FPS selection, live stream stats HUD, and one-click PNG screenshots right in the player bar.",
+        "Player Tools have been added and are enabled by default: Player Studio (visual & audio filters, per-channel profiles), direct MP4/TS stream recorder with resolution & FPS selection, live stream stats HUD, and one-click PNG screenshots right in the player bar.",
         "Chat messages are now stored in the local database (last 1 hour / up to 100,000 messages); you can now view users' message history from the current stream even in channels where you are not a moderator.",
         "Stream preview has been sped up; a live stream duration indicator and a setting to toggle preview audio have been added (audio is enabled by default).",
         "Fixed window shifting (size jump) that occurred while messages were loading when opening a user card.",
