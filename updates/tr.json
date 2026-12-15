@@ -17,9 +17,9 @@
         {
           "id": "player-tools",
           "icon": "sliders",
-          "title": "Oynatıcı Araçları (Stüdyo, Kaydedici ve İstatistikler)",
+          "title": "Oynatıcı Araçları (Stüdyo, Kaydedici, İstatistikler va dahası)",
           "summary": "Görüntü ve ses filtreleri, kalite/FPS seçilebilir MP4 yayın kaydı, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü doğrudan oynatıcı çubuğunda.",
-          "description": "Kick video oynatıcısına taşınabilir ve tam ekran uyumlu Oynatıcı Araçları eklendi ve varsayılan olarak aktif edildi. Oynatıcı Stüdyosu ile parlaklık, kontrast, doygunluk, renk tonu, yakınlaştırma, çevirme ve hazır görüntü modlarını genel veya kanal bazlı kaydedebilir; ses yükseltici (%300'e kadar), kompresör ve mono ses kullanabilirsiniz. Yayın Kaydedici ile yeniden kodlama olmadan doğrudan MP4/TS/WebM formatında, çözünürlük ve FPS seçerek doğrudan diske kayıt alabilir; Yayın İstatistikleri panelinden anlık FPS, tampon, bitrate ve kare verilerini takip edip tek tıkla PNG ekran görüntüsü indirebilirsiniz.",
+          "description": "Kick video oynatıcısına taşınabilir ve tam ekran uyumlu Oynatıcı Araçları eklendi ve varsayılan olarak aktif edildi. Oynatıcı Stüdyosu ile parlaklık, kontrast, doygunluk, renk tonu, yakınlaştırma, çevirme ve hazır görüntü modlarını genel veya kanal bazlı kaydedebilir; ses yükseltici (%300'e kadar), kompresör ve mono ses kullanabilirsiniz. Yayın Kaydedici ile yeniden kodlama olmadan doğrudan MP4/TS/WebM formatında, çözünürlük ve FPS seçerek doğrudan diske kayıt alabilir; Yayın İstatistikleri panelinden anlık FPS, tampon, bitrate ve kare verilerini takip edip tek tıkla PNG ekran görüntüsü indirebilirsiniz. Ve ekran görüntüsü aracı ile anlık videodan kareyi de indirebilirsiniz.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
         },
         {

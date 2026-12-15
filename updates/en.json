@@ -17,9 +17,9 @@
         {
           "id": "player-tools",
           "icon": "sliders",
-          "title": "Player Tools (Studio, Stream Recorder & Live Stats)",
+          "title": "Player Tools (Studio, Stream Recorder & Live Stats and more)",
           "summary": "Visual & audio filters, direct MP4/TS stream recording with quality/FPS selection, live telemetry HUD, and one-click screenshots right in the player bar.",
-          "description": "Draggable, fullscreen-ready Player Tools have been added directly inside the Kick video player and are enabled by default. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click.",
+          "description": "Draggable, fullscreen-ready Player Tools have been added directly inside the Kick video player and are enabled by default. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click. And with the screenshot tool, you can also download a frame from the live video.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
         },
         {
