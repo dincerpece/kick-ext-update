@@ -62,7 +62,7 @@
         },
         {
           "title": "Arayüz Düzeltmeleri",
-          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu, pencere boyutu değişince izleyici sayacının kutu dışına kayması ve sol menüdeki kanal gizleme butonunun fare çekilince sabit kalması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi. Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi. Sohbet bağlantı önizlemesine Instagram profil ve kullanıcı adı içeren gönderi (Reels) bağlantıları için destek eklendi. Ayarlar menüsündeki açılır başlıklara tıklama imleci eklendi."
+          "detail": "Güncelleme notları, görsel ve videolu yeni sürüm tanıtım arayüzüne kavuştu. Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu, pencere boyutu değişince izleyici sayacının kutu dışına kayması ve sol menüdeki kanal gizleme butonunun fare çekilince sabit kalması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi. Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi. Sohbet bağlantı önizlemesine Instagram profil ve kullanıcı adı içeren gönderi (Reels) bağlantıları için destek eklendi. Ayarlar menüsündeki açılır başlıklara tıklama imleci eklendi."
         }
       ],
       "message": [
@@ -83,6 +83,7 @@
         "Rol vurguları verilen cevaplarda da artık çalışıyor.",
         "Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi.",
         "Ayarlar menüsündeki açılır başlıklara tıklama imleci eklendi.",
+        "Güncelleme notları, görsel ve videolu yeni sürüm tanıtım arayüzüne kavuştu.",
         "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık sohbeti aşağı itmeden üst katmanda açılıyor.",
         "Pencere daraltılıp tekrar genişletildiğinde canlı izleyici sayacının katılım istatistikleri kutusunun dışına kayması düzeltildi.",
         "Sol menüdeki önerilen ve benzer kanallarda kanal gizleme butonunun kanal değiştirildikten sonra sabit kalması düzeltildi."
