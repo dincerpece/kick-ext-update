@@ -62,7 +62,7 @@
         },
         {
           "title": "Arayüz Düzeltmeleri",
-          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu, pencere boyutu değişince izleyici sayacının kutu dışına kayması ve sol menüdeki kanal gizleme butonunun fare çekilince sabit kalması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi. Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi."
+          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu, pencere boyutu değişince izleyici sayacının kutu dışına kayması ve sol menüdeki kanal gizleme butonunun fare çekilince sabit kalması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi. Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi. Sohbet bağlantı önizlemesine Instagram profil ve kullanıcı adı içeren gönderi (Reels) bağlantıları için destek eklendi."
         }
       ],
       "message": [
@@ -78,6 +78,7 @@
         "Yayın ön izleme, Moderasyon günlükleri ve Emote izleme başlıkları kaldırıldı.",
         "İzleyici istatistiklerinde tooltip'in önde görünmesi sağlandı.",
         "Güvenlik için bazı kritik yerlerin izinleri daraltıldı.",
+        "Sohbet bağlantı önizlemesine Instagram profil ve kullanıcı adı içeren gönderi (Reels) bağlantıları için destek eklendi.",
         "Fazla bellek kullanımına yol açan hatalar giderildi.",
         "Rol vurguları verilen cevaplarda da artık çalışıyor.",
         "Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi.",

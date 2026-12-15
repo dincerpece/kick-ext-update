@@ -62,7 +62,7 @@
         },
         {
           "title": "UI Fixes",
-          "detail": "Fixed scrollbar overlap in message histories, tooltip layering in viewer stats, the viewer counter detaching on window resize, and the sidebar channel hide button staying stuck visible after switching channels; simplified headers for Stream Preview, Moderation Logs, and Emote Preview. Fixed an issue where the Moderation Info Panel shifted into the side chat window."
+          "detail": "Fixed scrollbar overlap in message histories, tooltip layering in viewer stats, the viewer counter detaching on window resize, and the sidebar channel hide button staying stuck visible after switching channels; simplified headers for Stream Preview, Moderation Logs, and Emote Preview. Fixed an issue where the Moderation Info Panel shifted into the side chat window. Added support for Instagram profile and username-prefixed post (Reels) links in the chat link preview."
         }
       ],
       "message": [
@@ -78,6 +78,7 @@
         "Removed the titles for Stream Preview, Moderation Logs, and Emote Preview.",
         "Fixed the tooltip appearing behind elements in viewer stats.",
         "Restricted permissions in certain critical areas for improved security.",
+        "Added support for Instagram profile and username-prefixed post (Reels) links in the chat link preview.",
         "Fixed bugs causing excessive memory usage.",
         "Role highlights now also work on replied messages.",
         "Fixed an issue where the Moderation Info Panel shifted into the side chat window.",
