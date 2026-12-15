@@ -21,16 +21,24 @@
           "summary": "Visual & audio filters, direct MP4/TS stream recording with quality/FPS selection, live telemetry HUD, and one-click screenshots right in the player bar.",
           "description": "Draggable, fullscreen-ready Player Tools have been added directly inside the Kick video player and are enabled by default. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
+        },
+        {
+          "id": "search-live-meta",
+          "icon": "eye",
+          "title": "Live Stream Info in Search Bar",
+          "summary": "See live viewer counts and stream uptime for online streamers right inside the Kick search results.",
+          "description": "Added live viewer count and stream duration indicators for online streamers directly in Kick's search bar, enabled by default. It only queries live channels without wasting requests on offline ones, and can be toggled anytime in Settings.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.mp4"
         }
       ],
       "improvements": [
         {
           "title": "Local Chat Archive",
-          "detail": "Chat messages are now stored in your browser's local database (up to 100,000 messages per channel, preserved throughout active sessions), letting you view users' current-stream message history even in channels where you are not a moderator."
+          "detail": "Chat messages are stored in your browser's local database (up to 100,000 messages per channel), letting you view users' message and reply history in both the User Card and Action Panel even in channels where you are not a moderator."
         },
         {
           "title": "Faster Stream Preview & Audio Toggle",
-          "detail": "Stream preview has been upgraded to a lightweight direct HLS player for much faster loading, with a live stream duration badge and a setting to toggle preview audio (enabled by default)."
+          "detail": "Stream preview has been upgraded to a lightweight direct HLS player for much faster loading, with a live viewer count (with rolling digit animation), live stream duration badge, and a setting to toggle preview audio (enabled by default)."
         },
         {
           "title": "Memory & Performance Optimizations",
@@ -42,7 +50,7 @@
         },
         {
           "title": "User Card & Action Panel Polish",
-          "detail": "Fixed modal size jumps while loading messages, added a shadow and border to the moderation action panel, and simplified reply message styling."
+          "detail": "Fixed modal size jumps, widened the panel with a shadow, border, and Replies tab, renamed 'This Channel' to 'Messages', and simplified button spacing. Links in messages are now clickable, and clicking pastel-purple @mentions or replied-to users opens their User Detail Card."
         },
         {
           "title": "Role Highlights on Replies",
@@ -54,23 +62,26 @@
         },
         {
           "title": "UI Fixes",
-          "detail": "Fixed scrollbar overlap in message histories and tooltip layering in viewer stats; simplified headers for Stream Preview, Moderation Logs, and Emote Preview."
+          "detail": "Fixed scrollbar overlap in message histories, tooltip layering in viewer stats, and the viewer counter detaching outside the stats box when resizing the window; simplified headers for Stream Preview, Moderation Logs, and Emote Preview."
         }
       ],
       "message": [
         "Followed channels filter is now active! It is enabled by default. You can instantly find your followed channels by channel name, slug, or category.",
         "Player Tools have been added and are enabled by default: Player Studio (visual & audio filters, per-channel profiles), direct MP4/TS stream recorder with resolution & FPS selection, live stream stats HUD, and one-click PNG screenshots right in the player bar.",
-        "Chat messages are now stored in the local database (last 1 hour / up to 100,000 messages); you can now view users' message history from the current stream even in channels where you are not a moderator.",
-        "Stream preview has been sped up; a live stream duration indicator and a setting to toggle preview audio have been added (audio is enabled by default).",
+        "Search Live Info has been added and is enabled by default: view live viewer counts and stream duration for online streamers directly inside the search bar.",
+        "Chat messages are now stored in the local database (up to 100,000 messages per channel); you can view users' message and reply history in both the User Card and Action Panel even in channels where you are not a moderator.",
+        "Stream preview has been sped up; a live viewer count, live stream duration indicator, and a setting to toggle preview audio have been added (audio is enabled by default).",
         "Fixed window shifting (size jump) that occurred while messages were loading when opening a user card.",
-        "Added a shadow and border to the outer frame of the moderation action panel for better visibility.",
+        "Added a shadow and border to the outer frame of the moderation action panel, increased its width, added a Replies tab, renamed the 'This Channel' tab to 'Messages', and cleaned up extra button spacing for a simpler layout.",
+        "URLs in message history and replies inside the user card and moderation panel are now automatically detected and clickable; @mentions are highlighted in muted pastel purple, clicking either an @mention or a replied-to username opens their User Detail Card directly, and reply message styling has been simplified for better readability.",
         "Fixed the scrollbar overlapping message content in message histories.",
         "Removed the titles for Stream Preview, Moderation Logs, and Emote Preview.",
         "Fixed the tooltip appearing behind elements in viewer stats.",
         "Restricted permissions in certain critical areas for improved security.",
         "Fixed bugs causing excessive memory usage.",
         "Role highlights now also work on replied messages.",
-        "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down."
+        "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down.",
+        "Fixed an issue where the live viewer counter detached outside the participation stats box after narrowing and expanding the browser window."
       ]
     },
     {

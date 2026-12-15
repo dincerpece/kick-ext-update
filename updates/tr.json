@@ -21,16 +21,24 @@
           "summary": "Görüntü ve ses filtreleri, kalite/FPS seçilebilir MP4 yayın kaydı, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü doğrudan oynatıcı çubuğunda.",
           "description": "Kick video oynatıcısına taşınabilir ve tam ekran uyumlu Oynatıcı Araçları eklendi ve varsayılan olarak aktif edildi. Oynatıcı Stüdyosu ile parlaklık, kontrast, doygunluk, renk tonu, yakınlaştırma, çevirme ve hazır görüntü modlarını genel veya kanal bazlı kaydedebilir; ses yükseltici (%300'e kadar), kompresör ve mono ses kullanabilirsiniz. Yayın Kaydedici ile yeniden kodlama olmadan doğrudan MP4/TS/WebM formatında, çözünürlük ve FPS seçerek doğrudan diske kayıt alabilir; Yayın İstatistikleri panelinden anlık FPS, tampon, bitrate ve kare verilerini takip edip tek tıkla PNG ekran görüntüsü indirebilirsiniz.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
+        },
+        {
+          "id": "search-live-meta",
+          "icon": "eye",
+          "title": "Arama Çubuğunda Canlı Yayın Bilgileri",
+          "summary": "Arama sonuçlarındaki canlı yayıncıların anlık izleyici sayısını ve ne kadardır yayında olduklarını doğrudan görün.",
+          "description": "Kick arama çubuğunda canlı yayında olan kanallar için anlık izleyici sayısı ve canlı yayın süresi göstergesi eklendi ve varsayılan olarak aktif edildi. Çevrimdışı kanallara ekstra istek atmadan yalnızca canlı yayıncılar için çalışır; ayarlardan istediğiniz zaman açıp kapatabilirsiniz.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.mp4"
         }
       ],
       "improvements": [
         {
           "title": "Yerel Sohbet Arşivi",
-          "detail": "Sohbet mesajları artık tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar, aktif oturum boyunca korunarak) saklanıyor; mod olmadığınız kanallarda bile kullanıcıların bu yayındaki mesaj geçmişini görebilirsiniz."
+          "detail": "Sohbet mesajları tarayıcının yerel veritabanında (kanal başına 100.000 mesaja kadar) saklanır; yetkili (mod) olmadığınız kanallarda bile hem Kullanıcı Kartı'nda hem de Aksiyon Paneli'nde kullanıcıların mesaj ve yanıt geçmişini görebilirsiniz."
         },
         {
           "title": "Hızlandırılmış Yayın Ön İzleme ve Ses Kontrolü",
-          "detail": "Yayın ön izleme doğrudan hafif HLS oynatıcıya geçirilerek çok daha hızlı hale getirildi; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır)."
+          "detail": "Yayın ön izleme doğrudan hafif HLS oynatıcıya geçirilerek çok daha hızlı hale getirildi; canlı izleyici sayısı (kayan rakam animasyonuyla), canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır)."
         },
         {
           "title": "Bellek ve Performans Optimizasyonu",
@@ -42,7 +50,7 @@
         },
         {
           "title": "Kullanıcı Kartı & Aksiyon Paneli Düzenlemeleri",
-          "detail": "Kart açılırken oluşan boyut kayması giderildi, aksiyon paneline gölge ve kenarlık eklendi, yanıt mesajları daha sade ve okunabilir hale getirildi."
+          "detail": "Açılış boyut kayması giderildi; panel genişletilip gölge, kenarlık ve Yanıtlar sekmesi eklendi. 'Bu Kanal' sekmesi 'Mesajlar' oldu, buton boşlukları sadeleştirildi; mesajlardaki linkler tıklanabilir, @etiketler pastel mor ve tıklanınca detay kartı açacak şekilde güncellendi."
         },
         {
           "title": "Rol Vurguları Yanıtlarda da Aktif",
@@ -54,23 +62,26 @@
         },
         {
           "title": "Arayüz Düzeltmeleri",
-          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması ve izleyici istatistikleri tooltip katman sorunu düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi."
+          "detail": "Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu ve pencere daraltılıp genişletildiğinde izleyici sayacının kutu dışına kayması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi."
         }
       ],
       "message": [
         "Takip edilen kanallar filtresi artık aktif! Ve varsayılan olarak açıktır. Takip ettiğiniz kanalları kanal adı, slug veya kategoriye göre anında bulabilirsiniz.",
         "Oynatıcı Araçları eklendi ve varsayılan olarak açıktır: Oynatıcı Stüdyosu (görüntü/ses filtreleri, kanal bazlı profiller), çözünürlük ve FPS seçilebilir doğrudan MP4/TS yayın kaydedici, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü alma artık oynatıcı çubuğunda.",
-        "Sohbet mesajları artık yerel veritabanında (son 1 saat / 100.000 mesaja kadar) saklanıyor; mod olmadığınız kanallarda da kullanıcıların bu yayındaki mesaj geçmişini görebiliyorsunuz.",
-        "Yayın ön izleme hızlandırıldı; canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır).",
+        "Arama Canlı Bilgileri eklendi ve varsayılan olarak açıktır: Arama çubuğunda canlı yayında olan yayıncıların anlık izleyici sayısını ve ne kadardır yayında olduklarını doğrudan görebilirsiniz.",
+        "Sohbet mesajları artık yerel veritabanında (kanal başına 100.000 mesaja kadar) saklanıyor; yetkili (mod) olmadığınız kanallarda bile hem Kullanıcı Kartı'nda hem de Aksiyon Paneli'nde kullanıcıların mesaj ve yanıt geçmişini görebiliyorsunuz.",
+        "Yayın ön izleme hızlandırıldı; canlı izleyici sayısı, canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır).",
         "Kullanıcı kartı açılırken mesajlar yüklenene kadar oluşan pencere kayması (boyut değişimi) düzeltildi.",
-        "Moderasyon aksiyon panelinin dış çerçevesine belli olması için gölge (shadow) ve kenarlık eklendi.",
+        "Moderasyon aksiyon panelinin dış çerçevesine belli olması için gölge (shadow) ve kenarlık eklendi; panel genişliği artırıldı, Yanıtlar sekmesi eklendi, 'Bu Kanal' sekmesi 'Mesajlar' olarak güncellendi ve butonların etrafındaki gereksiz boşluklar temizlenerek arayüz sadeleştirildi.",
+        "Kullanıcı kartı ve moderasyon panelindeki mesaj geçmişi ile yanıtlarda geçen bağlantılar (URL) artık otomatik algılanarak tıklanabilir hale getirildi; etiketlenen (@kullanıcı) isimler pastel mor renkle vurgulanıyor, hem etiketlenen kullanıcılara hem de yanıtlardaki cevap verilen kişilere tıklayınca kullanıcı detay kartı doğrudan açılıyor ve yanıt mesajları daha okunabilir hale getirildi.",
         "Mesaj geçmişlerinde kaydırma (scroll) çuğubunun içeriğin üzerine gelmesi düzeltildi.",
         "Yayın ön izleme, Moderasyon günlükleri ve Emote izleme başlıkları kaldırıldı.",
         "İzleyici istatistiklerinde tooltip'in önde görünmesi sağlandı.",
         "Güvenlik için bazı kritik yerlerin izinleri daraltıldı.",
         "Fazla bellek kullanımına yol açan hatalar giderildi.",
         "Rol vurguları verilen cevaplarda da artık çalışıyor.",
-        "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık sohbeti aşağı itmeden üst katmanda açılıyor."
+        "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık sohbeti aşağı itmeden üst katmanda açılıyor.",
+        "Pencere daraltılıp tekrar genişletildiğinde canlı izleyici sayacının katılım istatistikleri kutusunun dışına kayması düzeltildi."
       ]
     },
     {
