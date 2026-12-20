@@ -25,9 +25,9 @@
         {
           "id": "search-live-meta",
           "icon": "eye",
-          "title": "Arama Çubuğunda Canlı Yayın Bilgileri",
-          "summary": "Arama sonuçlarındaki canlı yayıncıların anlık izleyici sayısını ve ne kadardır yayında olduklarını doğrudan görün.",
-          "description": "Kick arama çubuğunda canlı yayında olan kanallar için anlık izleyici sayısı ve canlı yayın süresi göstergesi eklendi ve varsayılan olarak aktif edildi. Çevrimdışı kanallara ekstra istek atmadan yalnızca canlı yayıncılar için çalışır; ayarlardan istediğiniz zaman açıp kapatabilirsiniz.",
+          "title": "Arama ve Kanal Kartlarında Canlı Yayın Bilgileri",
+          "summary": "Arama sonuçlarında, takip edilenlerde ve ana sayfadaki canlı yayın kartlarında anlık izleyici sayısını ve yayın süresini doğrudan görün.",
+          "description": "Kick arama çubuğuna ek olarak takip edilen kanallar, ana sayfadaki canlı yayın kartları ve izleyici sayısını gizleyen kanallar için de anlık izleyici sayısı ile canlı yayın süresi göstergesi eklendi ve varsayılan olarak aktif edildi. Çevrimdışı kanallara ekstra istek atmadan yalnızca canlı yayıncılar için çalışır; ayarlardan istediğiniz zaman açıp kapatabilirsiniz.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.mp4"
         }
       ],
@@ -41,8 +41,12 @@
           "detail": "Yayın ön izleme doğrudan hafif HLS oynatıcıya geçirilerek çok daha hızlı hale getirildi; canlı izleyici sayısı (kayan rakam animasyonuyla), canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır)."
         },
         {
+          "title": "Kick Yeni Arayüz Uyumluluğu",
+          "detail": "Kenar çubuğu arka planı, yayın ön izleme, uygulama butonu, kanal gizleme ve izleyici sayısı Kick'in yeni arayüzüne göre yeniden konumlandırıldı; Moderasyon Günlükleri ise yeni arayüze uyumlu şekilde yeniden konumlandırılıp boyutlandırıldı."
+        },
+        {
           "title": "Bellek ve Performans Optimizasyonu",
-          "detail": "Uzun yayınlarda yüksek RAM kullanımına yol açan bellek sızıntıları ve gereksiz render'lar giderildi."
+          "detail": "Uzun yayınlarda yüksek RAM kullanımına yol açan bellek sızıntıları ve gereksiz render'lar giderildi. Aksiyon paneli ve Kullanıcı Kartı'ndaki mesaj geçmişi artık parça parça yüklenip görünmeyen mesajlar DOM'dan gizlenerek çok daha hızlı ve akıcı çalışıyor."
         },
         {
           "title": "Güvenlik İyileştirmeleri",
@@ -61,6 +65,10 @@
           "detail": "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık açıldığında sohbeti aşağı itmeden üst katmanda açılıyor."
         },
         {
+          "title": "Otomatik Yayın Sekmesi Düzeltmesi",
+          "detail": "Ayrı sekmede sessiz olarak başlatılan bir yayın kapandığında, sesi açmak için ekranda duran aracın sabit kalması sorunu giderildi."
+        },
+        {
           "title": "Arayüz Düzeltmeleri",
           "detail": "Güncelleme notları, görsel ve videolu yeni sürüm tanıtım arayüzüne kavuştu. Mesaj geçmişindeki kaydırma çubuğu çakışması, izleyici istatistikleri tooltip katman sorunu, pencere boyutu değişince izleyici sayacının kutu dışına kayması ve sol menüdeki kanal gizleme butonunun fare çekilince sabit kalması düzeltildi; Yayın Ön İzleme, Moderasyon Günlükleri ve Emote İzleme başlıkları sadeleştirildi. Moderasyon info panelinin yan sohbet penceresine kayması düzeltildi. Sohbet bağlantı önizlemesine Instagram profil ve kullanıcı adı içeren gönderi (Reels) bağlantıları için destek eklendi."
         }
@@ -68,7 +76,7 @@
       "message": [
         "Takip edilen kanallar filtresi artık aktif! Ve varsayılan olarak açıktır. Takip ettiğiniz kanalları kanal adı, slug veya kategoriye göre anında bulabilirsiniz.",
         "Oynatıcı Araçları eklendi ve varsayılan olarak açıktır: Oynatıcı Stüdyosu (görüntü/ses filtreleri, kanal bazlı profiller), çözünürlük ve FPS seçilebilir doğrudan MP4/TS yayın kaydedici, canlı yayın istatistikleri ve tek tıkla ekran görüntüsü alma artık oynatıcı çubuğunda.",
-        "Arama Canlı Bilgileri eklendi ve varsayılan olarak açıktır: Arama çubuğunda canlı yayında olan yayıncıların anlık izleyici sayısını ve ne kadardır yayında olduklarını doğrudan görebilirsiniz.",
+        "Canlı Yayın Bilgileri eklendi ve varsayılan olarak açıktır: Arama çubuğunda, takip edilenlerde, ana sayfadaki canlı yayın kartlarında ve izleyici sayısını gizleyen kanallarda anlık izleyici sayısını ve ne kadardır yayında olduklarını doğrudan görebilirsiniz.",
         "Sohbet mesajları artık yerel veritabanında (kanal başına 100.000 mesaja kadar) saklanıyor; yetkili (mod) olmadığınız kanallarda bile hem Kullanıcı Kartı'nda hem de Aksiyon Paneli'nde kullanıcıların mesaj ve yanıt geçmişini görebiliyorsunuz.",
         "Yayın ön izleme hızlandırıldı; canlı izleyici sayısı, canlı yayın süresi göstergesi ve ön izleme sesini açıp kapatma ayarı eklendi (ses varsayılan olarak açıktır).",
         "Kullanıcı kartı açılırken mesajlar yüklenene kadar oluşan pencere kayması (boyut değişimi) düzeltildi.",
@@ -85,7 +93,10 @@
         "Güncelleme notları, görsel ve videolu yeni sürüm tanıtım arayüzüne kavuştu.",
         "Yayıncı panelinde (dashboard) Moderasyon Günlükleri ve Öngörü panellerinin görünmemesi sorunu giderildi; Öngörü paneli artık sohbeti aşağı itmeden üst katmanda açılıyor.",
         "Pencere daraltılıp tekrar genişletildiğinde canlı izleyici sayacının katılım istatistikleri kutusunun dışına kayması düzeltildi.",
-        "Sol menüdeki önerilen ve benzer kanallarda kanal gizleme butonunun kanal değiştirildikten sonra sabit kalması düzeltildi."
+        "Sol menüdeki önerilen ve benzer kanallarda kanal gizleme butonunun kanal değiştirildikten sonra sabit kalması düzeltildi.",
+        "Kenar çubuğu arka planı, yayın ön izleme, uygulama butonu, kanal gizleme ve izleyici sayısı Kick'in yeni arayüzüne göre yeniden konumlandırıldı; Moderasyon Günlükleri yeniden konumlandırılıp boyutlandırıldı.",
+        "Aksiyon paneli ve Kullanıcı Kartı'ndaki mesaj geçmişi artık parça parça yüklenip görünmeyen mesajlar DOM'dan gizlenerek daha hızlı ve sağlıklı bir deneyim sunuyor.",
+        "Otomatik yayın açıcıda ayrı sekmede sessiz başlayan yayın kapandığında sesi açmak için ekranda duran aracın sabit kalması sorunu çözüldü."
       ]
     },
     {

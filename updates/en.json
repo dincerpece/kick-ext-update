@@ -25,9 +25,9 @@
         {
           "id": "search-live-meta",
           "icon": "eye",
-          "title": "Live Stream Info in Search Bar",
-          "summary": "See live viewer counts and stream uptime for online streamers right inside the Kick search results.",
-          "description": "Added live viewer count and stream duration indicators for online streamers directly in Kick's search bar, enabled by default. It only queries live channels without wasting requests on offline ones, and can be toggled anytime in Settings.",
+          "title": "Live Stream Info in Search & Channel Cards",
+          "summary": "See live viewer counts and stream uptime directly in Kick search results, followed channels, and homepage live stream cards.",
+          "description": "Added live viewer count and stream duration indicators for online streamers across Kick's search bar, followed channels, homepage live stream cards, and channels with hidden viewer counts, enabled by default. It only queries live channels without wasting requests on offline ones, and can be toggled anytime in Settings.",
           "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.mp4"
         }
       ],
@@ -41,8 +41,12 @@
           "detail": "Stream preview has been upgraded to a lightweight direct HLS player for much faster loading, with a live viewer count (with rolling digit animation), live stream duration badge, and a setting to toggle preview audio (enabled by default)."
         },
         {
+          "title": "Kick New UI Compatibility",
+          "detail": "Repositioned Sidebar Channel Background, Stream Preview, the extension button, Channel Hider, and Viewer Count to fit Kick's new interface, and repositioned and resized Moderation Logs accordingly."
+        },
+        {
           "title": "Memory & Performance Optimizations",
-          "detail": "Resolved memory leaks and unnecessary re-renders that caused high RAM usage during long streams."
+          "detail": "Resolved memory leaks and unnecessary re-renders that caused high RAM usage during long streams. Message history in the Action Panel and User Card now loads incrementally while hiding off-screen messages from the DOM for a much faster, smoother experience."
         },
         {
           "title": "Security Hardening",
@@ -61,6 +65,10 @@
           "detail": "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down."
         },
         {
+          "title": "Auto Stream Opener Fix",
+          "detail": "Fixed an issue where the unmute button overlay remained stuck on screen after a muted stream opened in a separate tab ended."
+        },
+        {
           "title": "UI Fixes",
           "detail": "Release notes now feature a new What's New showcase interface with images and videos. Fixed scrollbar overlap in message histories, tooltip layering in viewer stats, the viewer counter detaching on window resize, and the sidebar channel hide button staying stuck visible after switching channels; simplified headers for Stream Preview, Moderation Logs, and Emote Preview. Fixed an issue where the Moderation Info Panel shifted into the side chat window. Added support for Instagram profile and username-prefixed post (Reels) links in the chat link preview."
         }
@@ -68,7 +76,7 @@
       "message": [
         "Followed channels filter is now active! It is enabled by default. You can instantly find your followed channels by channel name, slug, or category.",
         "Player Tools have been added and are enabled by default: Player Studio (visual & audio filters, per-channel profiles), direct MP4/TS stream recorder with resolution & FPS selection, live stream stats HUD, and one-click PNG screenshots right in the player bar.",
-        "Search Live Info has been added and is enabled by default: view live viewer counts and stream duration for online streamers directly inside the search bar.",
+        "Live Stream Info has been added and is enabled by default: view live viewer counts and stream duration for online streamers directly in the search bar, followed channels, homepage live stream cards, and channels with hidden viewer counts.",
         "Chat messages are now stored in the local database (up to 100,000 messages per channel); you can view users' message and reply history in both the User Card and Action Panel even in channels where you are not a moderator.",
         "Stream preview has been sped up; a live viewer count, live stream duration indicator, and a setting to toggle preview audio have been added (audio is enabled by default).",
         "Fixed window shifting (size jump) that occurred while messages were loading when opening a user card.",
@@ -85,7 +93,10 @@
         "Release notes now feature a new What's New showcase interface with images and videos.",
         "Fixed an issue where the Moderation Logs and Prediction panels did not appear in the creator dashboard; the Prediction panel now expands as an overlay without pushing chat messages down.",
         "Fixed an issue where the live viewer counter detached outside the participation stats box after narrowing and expanding the browser window.",
-        "Fixed an issue where the channel hide button in sidebar recommended and similar channels remained stuck visible after switching channels."
+        "Fixed an issue where the channel hide button in sidebar recommended and similar channels remained stuck visible after switching channels.",
+        "Repositioned Sidebar Channel Background, Stream Preview, the extension button, Channel Hider, and Viewer Count for Kick's new interface; repositioned and resized Moderation Logs.",
+        "Message history in the Action Panel and User Card now loads in chunks while hiding off-screen messages from the DOM for a faster, smoother experience.",
+        "Fixed an issue in Auto Stream Opener where the unmute control remained stuck on screen after a stream opened muted in a separate tab ended."
       ]
     },
     {
