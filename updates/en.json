@@ -1,34 +1,7 @@
 {
-  "currentVersion": "1.0.25",
+  "currentVersion": "1.0.24",
   "forceUpdate": false,
   "history": [
-    {
-      "version": "1.0.25",
-      "improvements": [
-        {
-          "title": "User Detail Card & Local Archive Support When Moderation Logs Are Disabled",
-          "detail": "Fixed an issue where clicking replied-to or mentioned users in the Action Panel did not open the User Detail Card when Moderation Logs were disabled. Chat messages and replies now continue archiving to the local database in the background so message and reply history remain fully available."
-        },
-        {
-          "title": "Release Notes Language & Popup Layout Fixes",
-          "detail": "Fixed an issue where release notes content did not reload in the selected language (TR/EN) when switching languages; fixed bottom navigation buttons crowding and overflowing inside the narrow extension popup."
-        },
-        {
-          "title": "Stream Stats Performance & Freeze Fix",
-          "detail": "Removed the 60 Hz frame callback and per-second full re-render loop that could cause stream freezes and FPS drops while Stream Stats was open. The panel now runs on an isolated GPU layer with zero re-renders and automatically pauses polling when the tab is in the background."
-        },
-        {
-          "title": "Note: For Users Experiencing Fullscreen Stutters or Frame Drops on Chrome / Edge",
-          "detail": "On certain Chrome/Edge versions with Windows + NVIDIA GPUs, an upstream Chromium hardware video decoder (D3D11VideoDecoder) bug—independent of this extension—can cause periodic freezes and dropped frames when watching 1080p60 live streams in fullscreen. If you encounter this, set chrome://flags/#disable-accelerated-video-decode to Disabled and restart your browser (only video decoding moves to CPU; general page and GPU graphics acceleration remain enabled)."
-        }
-      ],
-      "message": [
-        "Fixed an issue where clicking replied-to or mentioned users in the Action Panel failed to open the User Detail Card while Moderation Logs were disabled; chat messages and replies are now archived to the local database even when the panel is off.",
-        "Fixed release notes content not reloading when switching languages and resolved bottom navigation buttons overflowing inside the extension popup.",
-        "Fixed stream freezes and FPS drops while the Stream Stats HUD was open by rebuilding it on an isolated GPU layer with zero per-second re-renders and background tab pausing.",
-        "Note (Fullscreen Stutters / Frame Drops): On certain Chrome/Edge versions with Windows + NVIDIA GPUs, if you experience fullscreen freezes or dropped frames on 1080p60 streams (an upstream Chromium D3D11VideoDecoder issue independent of this extension), setting chrome://flags/#disable-accelerated-video-decode to Disabled and restarting your browser resolves it immediately."
-      ]
-    },
     {
       "version": "1.0.24",
       "intro": "Kick Tools with dp v1.0.24 brings Player Tools, instant followed-channel search, much faster stream previews, and major performance improvements:",

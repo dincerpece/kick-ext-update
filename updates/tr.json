@@ -1,34 +1,7 @@
 {
-  "currentVersion": "1.0.25",
+  "currentVersion": "1.0.24",
   "forceUpdate": false,
   "history": [
-    {
-      "version": "1.0.25",
-      "improvements": [
-        {
-          "title": "Moderasyon Günlükleri Kapalıyken Kullanıcı Kartı & Yerel Arşiv Desteği",
-          "detail": "Moderasyon Günlükleri kapalı olduğunda Aksiyon Paneli'nden yanıt verilen veya etiketlenen kullanıcılara tıklanınca Kullanıcı Detay Kartı'nın açılmaması giderildi. Sohbet mesajları ve yanıtları artık Moderasyon Günlükleri kapalıyken de yerel veritabanına arşivlenerek Aksiyon Paneli ve Kullanıcı Kartı'nda eksiksiz görüntüleniyor."
-        },
-        {
-          "title": "Güncelleme Ekranı Dil & Popup Düzenlemeleri",
-          "detail": "Dil değiştirildiğinde güncelleme notları içeriğinin yeni dile (TR/EN) otomatik güncellenmemesi giderildi; eklenti popup'ında güncelleme ekranı açıldığında alt navigasyon butonlarının sıkışıp taşması düzeltildi."
-        },
-        {
-          "title": "Yayın İstatistikleri Performans & Donma Düzeltmesi",
-          "detail": "Yayın İstatistikleri açıkken yayında donma ve FPS düşüşüne yol açabilen 60 Hz kare geri çağrısı ve saniyelik tam yeniden render yapısı kaldırıldı. Panel artık izole GPU katmanında sıfır yeniden render ile çalışıyor ve sekme arka plandayken veri toplamayı otomatik duraklatıyor."
-        },
-        {
-          "title": "Not: Chrome / Edge Tam Ekran Donma & Kare Kaybı Yaşayanlar İçin",
-          "detail": "Windows + NVIDIA ekran kartı kullanan bazı Chrome/Edge sürümlerinde, eklentiden bağımsız olarak 1080p60 canlı yayınları tam ekranda izlerken Chromium'un donanım video çözücüsü (D3D11VideoDecoder) kaynaklı kare kaybı ve takılmalar yaşanabiliyor. Böyle bir durum yaşarsanız chrome://flags/#disable-accelerated-video-decode ayarını Disabled yapıp tarayıcıyı yeniden başlatmanız sorunu anında çözer (yalnızca video çözme işlemi CPU'ya geçer, genel grafik hızlandırma GPU'da kalmaya devam eder)."
-        }
-      ],
-      "message": [
-        "Moderasyon Günlükleri kapalıyken Aksiyon Paneli'nden yanıt verilen veya etiketlenen kullanıcılara tıklanınca Kullanıcı Detay Kartı'nın açılmaması sorunu giderildi; sohbet mesajları ve yanıtları artık panel kapalıyken de yerel veritabanına arşivlenerek eksiksiz görüntüleniyor.",
-        "Dil değiştirildiğinde güncelleme notları içeriğinin otomatik olarak yeni dile güncellenmemesi ve eklenti popup'ında alt navigasyon butonlarının sıkışması düzeltildi.",
-        "Yayın İstatistikleri paneli açıkken oluşan yayın donması ve FPS düşüşü giderildi; panel izole GPU katmanında sıfır yeniden render ile çok daha hafif ve kararlı çalışacak şekilde yenilendi.",
-        "Not (Tam Ekran Donma / Kare Kaybı): Windows + NVIDIA kullanan bazı Chrome/Edge sürümlerinde eklentiden bağımsız olarak tam ekranda 1080p60 yayınlarda donma veya kare kaybı yaşarsanız, chrome://flags/#disable-accelerated-video-decode ayarını Disabled yapıp tarayıcıyı yeniden başlatmanız sorunu anında giderir."
-      ]
-    },
     {
       "version": "1.0.24",
       "intro": "Kick Tools with dp v1.0.24 ile Oynatıcı Araçları, takip edilen kanallarda anlık arama, çok daha hızlı yayın ön izleme ve kapsamlı performans iyileştirmeleri geldi:",
