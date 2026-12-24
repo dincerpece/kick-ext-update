@@ -1,7 +1,80 @@
 {
-  "currentVersion": "1.0.24",
+  "currentVersion": "1.0.25",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.25",
+      "intro": "Kick Tools with dp v1.0.25 brings Per-Channel Auto Stream Opener, an upgraded Raid Blocker, major performance/UI fixes, and a helpful tip for Chrome/Edge fullscreen stutters:",
+      "highlights": [
+        {
+          "id": "auto-stream-opener",
+          "icon": "tv",
+          "title": "Per-Channel Auto Stream Opener",
+          "summary": "Add specific channels to your auto-open list in one click so only your chosen streamers launch automatically when they go live.",
+          "description": "Added a native-styled Auto Stream Opener toggle button directly to the channel header. Previously, every followed channel with Kick notifications enabled auto-opened; going forward, only channels you add via this button or the scrollable list in Settings (with Kick notifications/bell enabled) will automatically open in a new tab when they go live. Toggle any channel in one click and manage your saved list anytime in Settings.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/auto-stream-opener/auto-stream-opener.webm"
+        },
+        {
+          "id": "raid-blocker",
+          "icon": "shield",
+          "title": "Upgraded Raid Blocker & Still Go Override",
+          "summary": "Track the 4-second green-to-red countdown right on the button and click once to abort cancellation and join the raid anyway.",
+          "description": "Increased the automatic raid cancellation window from 3 seconds to 4 seconds. When a blocked raid pops up, an animated 'Raid cancel active — Still go to this channel' button sweeps from green to red right-to-left so you can see the remaining time at a glance. Click it before the timer runs out to abort cancellation and let the raid proceed normally, or do nothing to cancel automatically.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/raid-blocker/raid-blocker.webm"
+        },
+        {
+          "id": "fullscreen-video-decode",
+          "icon": "bolt",
+          "title": "Note: Chrome / Edge Fullscreen Stutters & Frame Drops",
+          "summary": "Experiencing fullscreen freezes or dropped frames on 1080p60 streams on Windows + NVIDIA? Fix it with one Chrome flag.",
+          "description": "On certain Chrome/Edge versions with Windows + NVIDIA GPUs, an upstream Chromium hardware video decoder (D3D11VideoDecoder) bug—independent of this extension—can cause periodic freezes and dropped frames when watching 1080p60 live streams in fullscreen. If you encounter this, open chrome://flags/#disable-accelerated-video-decode, set 'Hardware-accelerated video decode' to Disabled, and restart your browser. Only video decoding moves to CPU; general page and GPU graphics acceleration remain enabled.",
+          "media": "https://dincerpece.github.io/kick-ext-update/images/fullscreen-video-decode/chrome-disable-accelerated-video-decode.webp",
+          "mediaAlt": "Chrome flags Hardware-accelerated video decode set to Disabled"
+        }
+      ],
+      "improvements": [
+        {
+          "title": "User Detail Card & Local Archive Support When Moderation Logs Are Disabled",
+          "detail": "Fixed an issue where clicking replied-to or mentioned users in the Action Panel did not open the User Detail Card when Moderation Logs were disabled. Chat messages and replies now continue archiving to the local database in the background so message and reply history remain fully available."
+        },
+        {
+          "title": "Release Notes Language & Popup Layout Fixes",
+          "detail": "Fixed an issue where release notes content did not reload in the selected language (TR/EN) when switching languages; fixed bottom navigation buttons crowding and overflowing inside the narrow extension popup."
+        },
+        {
+          "title": "Stream Stats Performance & Freeze Fix",
+          "detail": "Removed the 60 Hz frame callback and per-second full re-render loop that could cause stream freezes and FPS drops while Stream Stats was open. The panel now runs on an isolated GPU layer with zero re-renders and automatically pauses polling when the tab is in the background."
+        },
+        {
+          "title": "Content Viewer (Clip & VOD) Fixes",
+          "detail": "Fixed newly created clips (!clip) failing with 'Clip could not be loaded' by migrating to Kick's current clip API. Moved title and publisher metadata into a single unified bar below the video, enlarged avatars, and added publisher avatars to VOD playback. Fixed the settings menu not opening in compact mode, and kept the floating viewer inside the viewport on window resize while restoring its last dragged position when widened back."
+        },
+        {
+          "title": "Instant Native Viewer Count Hiding, Faster Load & New Layout Fix",
+          "detail": "Eliminated the brief flash of Kick's native viewer count on page load when the extension's Viewer Count tracker is enabled, fixed the tracker not appearing on Kick's updated channel header layout, and prevented delays or resets when shrinking and expanding the browser window."
+        },
+        {
+          "title": "VOD / Clip Pages & Channel Tab Optimization",
+          "detail": "Moderation Logs and the Prediction panel no longer attach or run background sockets/database writes on VOD (/videos/...) and clip (/clips/...) detail pages. Prevented unnecessary panel re-renders when switching between a live channel's About, Videos, Clips, and Schedule tabs."
+        },
+        {
+          "title": "Notification Audio Optimization & App Notification Settings",
+          "detail": "Added sound (with volume slider) and desktop notification toggles for the extension's own notifications. Compressed notification audio files to reduce extension size without quality loss, balanced playback loudness, and fixed an issue where the first notification sound could occasionally be missed."
+        }
+      ],
+      "message": [
+        "Added Per-Channel Auto Stream Opener: previously, all followed channels with Kick notifications enabled auto-opened; going forward, only channels you add via the new channel header button or the scrollable Settings list (with Kick notifications enabled) will auto-open when they go live.",
+        "Upgraded Raid Blocker: increased auto-cancel delay to 4 seconds and added a green-to-red countdown 'Raid cancel active — Still go to this channel' button so you can click to abort cancellation and join the raid anytime before the timer ends.",
+        "Fixed an issue where clicking replied-to or mentioned users in the Action Panel failed to open the User Detail Card while Moderation Logs were disabled; chat messages and replies are now archived to the local database even when the panel is off.",
+        "Fixed release notes content not reloading when switching languages and resolved bottom navigation buttons overflowing inside the extension popup.",
+        "Fixed stream freezes and FPS drops while the Stream Stats HUD was open by rebuilding it on an isolated GPU layer with zero per-second re-renders and background tab pausing.",
+        "Fixed newly created clips failing to load in the Content Viewer, moved clip/VOD info below the video with larger publisher avatars, fixed the compact-mode settings menu, and kept the floating viewer inside the viewport across window resizes.",
+        "Eliminated the brief flash of Kick's native viewer counter on page load when the extension's Viewer Count tracker is enabled, fixed it not appearing on Kick's updated channel header layout, and prevented delays or resets when shrinking and expanding the browser window.",
+        "Disabled Moderation Logs and Prediction panel on VOD/clip detail pages and prevented unnecessary re-renders when switching channel tabs.",
+        "Added App Notification Settings (sound toggle, volume slider, and desktop notification toggle); compressed notification audio files to reduce extension size, balanced loudness levels, and improved first-play notification audio reliability.",
+        "Note (Fullscreen Stutters / Frame Drops): On certain Chrome/Edge versions with Windows + NVIDIA GPUs, if you experience fullscreen freezes or dropped frames on 1080p60 streams (an upstream Chromium D3D11VideoDecoder issue independent of this extension), setting chrome://flags/#disable-accelerated-video-decode to Disabled and restarting your browser resolves it immediately."
+      ]
+    },
     {
       "version": "1.0.24",
       "intro": "Kick Tools with dp v1.0.24 brings Player Tools, instant followed-channel search, much faster stream previews, and major performance improvements:",
@@ -12,7 +85,7 @@
           "title": "Followed Channels Filter",
           "summary": "Instantly search your followed channels in the sidebar by name, slug, or category.",
           "description": "A built-in search bar has been added to the Followed Channels sidebar section and is enabled by default. All your followed channels load seamlessly in the background so you can filter instantly by name, slug, or category while keeping live channels on top.",
-          "media": "https://dincerpece.github.io/kick-ext-update/videos/following-filter/following-filter.mp4"
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/following-filter/following-filter.webm"
         },
         {
           "id": "player-tools",
@@ -20,7 +93,7 @@
           "title": "Player Tools (Studio, Stream Recorder & Live Stats and more)",
           "summary": "Visual & audio filters, direct MP4/TS stream recording with quality/FPS selection, live telemetry HUD, and one-click screenshots right in the player bar.",
           "description": "Draggable, fullscreen-ready Player Tools have been added directly inside the Kick video player and are enabled by default. Use Player Studio to tune brightness, contrast, saturation, hue, zoom, flip, and quick presets globally or per channel, along with up to 300% audio boost, loudness compressor, and mono mode. Record live streams directly to disk in MP4/TS/WebM with resolution & FPS selection and zero re-encoding overhead, monitor live FPS, buffer, bitrate, and frame metrics in the Stream Stats HUD, and download PNG screenshots in one click. And with the screenshot tool, you can also download a frame from the live video.",
-          "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.mp4"
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/player-tools/player-tools.webm"
         },
         {
           "id": "search-live-meta",
@@ -28,7 +101,7 @@
           "title": "Live Stream Info in Search & Channel Cards",
           "summary": "See live viewer counts and stream uptime directly in Kick search results, followed channels, and homepage live stream cards.",
           "description": "Added live viewer count and stream duration indicators for online streamers across Kick's search bar, followed channels, homepage live stream cards, and channels with hidden viewer counts, enabled by default. It only queries live channels without wasting requests on offline ones, and can be toggled anytime in Settings.",
-          "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.mp4"
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/search-live-meta/search-live-meta.webm"
         }
       ],
       "improvements": [
