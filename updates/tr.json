@@ -1,7 +1,76 @@
 {
-  "currentVersion": "1.0.25",
+  "currentVersion": "1.0.26",
   "forceUpdate": false,
   "history": [
+    {
+      "version": "1.0.26",
+      "intro": "Kick Tools with dp v1.0.26 ile kanal bazlı Otomatik Yayın Açıcı, geliştirilmiş Raid İptali, yenilenmiş özel Klip/VOD oynatıcısı, kapsamlı performans/arayüz iyileştirmeleri ve Chrome tam ekran donma sorunu için faydalı bir ipucu geldi:",
+      "highlights": [
+        {
+          "id": "auto-stream-opener",
+          "icon": "tv",
+          "title": "Kanal Bazlı Otomatik Yayın Açıcı",
+          "summary": "İstediğiniz kanalları tek tıkla otomatik yayın açma listesine ekleyin; yayın başladığında yalnızca seçtiğiniz kanallar otomatik açılsın.",
+          "description": "Kanal başlığına Kick arayüzüyle uyumlu Otomatik Yayın Açıcı butonu eklendi. Daha önce Kick bildirimleri açık olan tüm takip edilen kanallar otomatik açılıyordu; artık yalnızca bu butonla veya ayarlardaki kaydırılabilir listeden eklediğiniz ve Kick bildirimleri (zil) açık olan yayıncılar canlı yayına geçtiğinde otomatik olarak yeni sekmede açılır. Tek tıkla bulunduğunuz kanalı listeye ekleyip çıkarabilir, ayarlar ekranından tüm listenizi yönetebilirsiniz.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/auto-stream-opener/auto-stream-opener.webm"
+        },
+        {
+          "id": "raid-blocker",
+          "icon": "shield",
+          "title": "Geliştirilmiş Raid İptali & Yine de Git Butonu",
+          "summary": "4 saniyelik yeşilden kırmızıya dolan geri sayım butonuyla raid iptalini anlık takip edin; isterseniz tek tıkla iptali durdurup raide katılın.",
+          "description": "Otomatik raid iptal süresi 3 saniyeden 4 saniyeye çıkarıldı. Raid engellenecek bir kanal geldiğinde modalda yeşilden kırmızıya doğru sağdan sola dolan animasyonlu 'Raid iptali aktif — Yine de bu kanala git' butonu görünür. Süre dolmadan bu butona tıklarsanız otomatik iptal anında durdurulur ve raid normal şekilde gerçekleşir; tıklamazsanız süre sonunda raid otomatik olarak iptal edilir.",
+          "media": "https://dincerpece.github.io/kick-ext-update/videos/raid-blocker/raid-blocker.webm"
+        },
+        {
+          "id": "fullscreen-video-decode",
+          "icon": "bolt",
+          "title": "Not: Chrome / Edge Tam Ekran Donma & Kare Kaybı",
+          "summary": "Windows + NVIDIA sistemlerde tam ekranda 1080p60 yayınlarda donma veya kare kaybı yaşıyorsanız tek ayarla çözün.",
+          "description": "Windows + NVIDIA ekran kartı kullanan bazı Chrome/Edge sürümlerinde, eklentiden bağımsız olarak 1080p60 canlı yayınları tam ekranda izlerken Chromium'un donanım video çözücüsü (D3D11VideoDecoder) kaynaklı kare kaybı ve takılmalar yaşanabiliyor. Böyle bir durum yaşarsanız chrome://flags/#disable-accelerated-video-decode adresine gidip 'Hardware-accelerated video decode' ayarını Devre dışı (Disabled) yapıp tarayıcıyı yeniden başlatmanız sorunu anında çözer. Yalnızca video çözme işlemi CPU'ya geçer; genel sayfa ve grafik hızlandırma GPU'da kalmaya devam eder.",
+          "media": "https://dincerpece.github.io/kick-ext-update/images/fullscreen-video-decode/chrome-disable-accelerated-video-decode.webp",
+          "mediaAlt": "Chrome flags Hardware-accelerated video decode ayarı Devre dışı"
+        }
+      ],
+      "improvements": [
+        {
+          "title": "Yeni Modern Özel Klip & VOD Oynatıcısı",
+          "detail": "İçerik Görüntüleyici'deki klip ve VOD oynatıcısı sıfırdan modern bir arayüzle yenilendi ve harici oynatıcı paketleri (Vidstack, dashjs) tamamen kaldırılarak eklenti boyutu küçültüldü. Oynatma hızı (0.25x–2x), HLS kalite seçimi (Otomatik + mevcut çözünürlükler), zaman çizelgesi üzerinde ön izleme, akıcı ses kaydırıcısı, Resim İçinde Resim (PiP), tam ekran, klavye kısayolları ve küçük pencerede kaydırılabilir ayar menüsü artık eksiksiz ve 38 dilde destekleniyor."
+        },
+        {
+          "title": "Güncelleme Ekranı & Yayın Ön İzleme Çeviri Düzeltmeleri",
+          "detail": "Belarusça, Makedonca, Moğolca, Basitleştirilmiş Çince ve Geleneksel Çince dillerinde Güncelleme Ekranı (Geç, Geri, İleri, Tamamlandı vb.) ve Yayın Ön İzleme Sesi alanlarının İngilizce görünmesi giderildi; Sırpça dil dosyasında bu alanlar Kiril alfabesiyle tutarlı hale getirildi."
+        },
+        {
+          "title": "Moderasyon Günlükleri Kapalıyken Kullanıcı Kartı & Yerel Arşiv Desteği",
+          "detail": "Moderasyon Günlükleri kapalı olduğunda Aksiyon Paneli'nden yanıt verilen veya etiketlenen kullanıcılara tıklanınca Kullanıcı Detay Kartı'nın açılmaması giderildi. Sohbet mesajları ve yanıtları artık Moderasyon Günlükleri kapalıyken de yerel veritabanına arşivlenerek Aksiyon Paneli ve Kullanıcı Kartı'nda eksiksiz görüntüleniyor."
+        },
+        {
+          "title": "Güncelleme Ekranı Dil & Popup Düzenlemeleri",
+          "detail": "Dil değiştirildiğinde güncelleme notları içeriğinin yeni dile (TR/EN) otomatik güncellenmemesi giderildi; eklenti popup'ında güncelleme ekranı açıldığında alt navigasyon butonlarının sıkışıp taşması düzeltildi."
+        },
+        {
+          "title": "Yayın İstatistikleri Performans & Donma Düzeltmesi",
+          "detail": "Yayın İstatistikleri açıkken yayında donma ve FPS düşüşüne yol açabilen 60 Hz kare geri çağrısı ve saniyelik tam yeniden render yapısı kaldırıldı. Panel artık izole GPU katmanında sıfır yeniden render ile çalışıyor ve sekme arka plandayken veri toplamayı otomatik duraklatıyor."
+        },
+        {
+          "title": "İçerik Görüntüleyici (Klip & VOD) Düzeltmeleri",
+          "detail": "Anlık alınan yeni kliplerin (!clip) 'Klip yüklenemedi' hatası vermesi yeni Kick klip API'sine geçilerek giderildi. Başlık ve yayıncı bilgileri video alanının hemen altına tek blok olarak taşındı, avatarlar büyütüldü ve VOD oynatıcısına da yayıncı avatarı eklendi. Küçük pencerede ayar menüsünün açılmaması düzeltildi; pencere artık dar ekranlarda dışarı taşmıyor ve ekran genişleyince en son bırakılan konuma geri dönüyor."
+        },
+        {
+          "title": "İzleyici Sayacı Anında Gizleme, Hızlı Yükleme & Yeni Arayüz Uyumu",
+          "detail": "İzleyici Sayacı özelliği açıkken Kick'in kendi sayacının sayfa açılışında kısa süre görünüp kaybolması giderildi; Kick'in yeni kanal başlığı düzeninde izleyici sayacının görünmemesi ve pencere daraltılıp büyütüldüğünde geç yüklenmesi/sıfırlanması düzeltildi."
+        },
+        {
+          "title": "VOD / Klip Sayfaları & Kanal Sekme Optimizasyonu",
+          "detail": "Moderasyon Günlükleri ve Öngörü paneli artık VOD (/videos/...) ve klip (/clips/...) detay sayfalarında açılmıyor ve arka planda gereksiz bağlantı/veritabanı yazımı yapmıyor. Aynı kanalda Hakkında, Videolar, Klipler ve Program sekmeleri arasında geçerken panellerin yeniden render olması giderildi."
+        },
+        {
+          "title": "Bildirim Ses Dosyaları & Uygulama Bildirim Ayarları",
+          "detail": "Uygulamanın kendi bildirimleri için sesli (ses seviyesi dahil) ve masaüstü bildirim ayarları eklendi. Bildirim ses dosyaları kalite kaybı olmadan sıkıştırılarak eklenti boyutu küçültüldü, ses seviyeleri dengelendi ve ilk bildirimde sesin çalmamasına yol açabilen gecikme giderildi."
+        }
+      ]
+    },
     {
       "version": "1.0.25",
       "intro": "Kick Tools with dp v1.0.25 ile kanal bazlı Otomatik Yayın Açıcı, geliştirilmiş Raid İptali, kapsamlı performans/arayüz iyileştirmeleri ve Chrome tam ekran donma sorunu için faydalı bir ipucu geldi:",
